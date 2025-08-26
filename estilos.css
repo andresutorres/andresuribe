@@ -1,0 +1,232 @@
+body{
+    background-color: rgba(229, 234, 234, 0.854)
+}
+
+h1{color: rgb(222, 58, 90);
+font-size: 50px;}
+
+h3{
+    font-size: 40px;
+    color: indigo;
+}
+
+h4{ color: chocolate;
+font-size: 30px;}
+
+p{color: rgb(198, 198, 55);font-family: Arial, Helvetica, sans-serif;margin: 5%;font-size: 26px;}
+
+.primaria{color: rgb(30, 3, 184);}
+
+.parrafo{
+    color: rgb(5, 5, 15);
+    font-size: 30px;
+}
+.catalogo{
+    font-family: fantasy;
+    font-size: 25px;
+}
+H6{
+    color:rgb(225, 19, 19);
+    font-size: 20px;
+}
+
+.introduccion{
+    font-size: 500px;
+    width: 1000px;
+    height: 500px;
+}
+
+.secundaria{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-size: 15px;}
+
+.formulario{
+    color: darkred;
+    font-size: 40px;
+}
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 800;
+    font-style: normal;}
+
+    .fondo{
+        background-image: url(https://istanbulfashioncenter.com/cdn/shop/articles/differences-between-boutiques-and-chain--9768.jpg?v=1744628368);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        width: 800px;
+        height: 200px;
+        margin: 20px;
+        padding: 10px;
+        left: 30%;
+}
+.caja1{
+    width: 800px;
+    height: 200PX;
+    margin: 10px;
+    padding: 10px;
+    border: 2px none}
+
+
+.CAJA3{
+    width: 290px;
+    height: 80PX;
+    margin: 5px;
+    padding: 5px;
+    position: absolute;
+    right: -7%;
+    top: -2%;
+}
+
+.caja2{
+    width: 230px;
+    height: 250PX;
+    margin: 20px;
+    padding: 20px;;
+}
+
+
+.grid-container{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 10px;
+}
+
+.grid-item:hover{
+    background-color: rgb(244, 244, 112);
+    padding: 20px;
+}
+h1:hover{
+    background-color: rgb(27, 160, 227);
+    animation: mover 5s;
+}
+
+@keyframes mover {
+    0% {transform: translateX(0);}
+    25% {transform: translateX(-50px);}
+    50% {transform: translateY(-50px);}
+    75% {transform: translateY(20px);}
+    100% {transform: translateX(50px);}
+}
+
+@media (max-width: 700px) {
+    .contenedor{
+        flex-direction: column;
+    }
+    .caja{
+        width: 300px;
+    }
+}     
+
+
+  table{
+    width: 70%;
+    border-collapse: collapse;
+  }
+
+  th, td{
+    padding: 10px;
+    border: 1px solid #08a547c9;
+    text-align: center;
+  }
+  th{
+    background-color: rgba(224, 80, 13, 0.269);
+  }
+
+  form{
+    display: flex;
+    flex-direction: column;
+    margin-left: 20%;
+    margin-right: 30%;
+    width: 50%;
+  }
+  
+form input{
+    margin: 10px;
+    padding: 10px;
+    font-size: 15px;
+}
+button{
+    background-color: rgb(207, 109, 4);
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(61, 223, 32);
+}
+
+.buscar{
+    background-color: rgb(224, 91, 14);
+    color: rgb(21, 5, 5);
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.buscar:hover{
+    background-color: rgb(61, 223, 32)
+}
+
+.menu-btn {
+    width: 40px;
+    height: 40px;
+    background-color: blue;
+    border: black;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0;
+    z-index: 1000; 
+  }
+  
+.linea {
+    display: block;
+    width: 3.2%;
+    height: 1px;
+    background-color: #cb1212;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .menu-navegacion {
+    background-image: url(fondo-menu.jpeg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: fixed;
+    top: 50px;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    transition: all 0.5s ease-in-out;
+    z-index: 1000;
+  }
+  
+  .menu-navegacion.visible {
+    left: 0;
+  }
+ 
+  body{
+    background-image: url(abadia.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  section{
+    display: flex;
+    width: 1200px;
+    height: 430px;
+  }
+
+  section img{
+    width: 0px;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: .8;
+    transition: .5s ease;
+  }
+  section img:hover{
+    cursor: pointer;
+    width: 300px;
+    opacity: 1;
+    filter: contrast(120%);
+  }
